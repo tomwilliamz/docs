@@ -40,12 +40,19 @@
         "tab": "Using Supercase",
         "groups": [
           {
-            "group": "Using Supercase",
+            "group": "Build Your Case",
             "pages": [
               "sales/when-to-use",
               "sales/qualify",
               "sales/research",
-              "sales/supercase-tabs",
+              "sales/evidence",
+              "sales/supercase-tabs"
+            ]
+          },
+          {
+            "group": "Brand & Share",
+            "pages": [
+              "sales/branding",
               "sales/share"
             ]
           }
@@ -58,6 +65,7 @@
             "group": "The Model",
             "pages": [
               "sales/cost-of-inaction",
+              "sales/canary-metric",
               "sales/three-options",
               "sales/handling-objections"
             ]
