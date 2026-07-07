@@ -32,7 +32,12 @@
         "groups": [
           {
             "group": "Overview",
-            "pages": ["index", "getting-started", "sales/your-first-supercase"]
+            "pages": [
+              "index",
+              "how-supercase-is-structured",
+              "getting-started",
+              "sales/your-first-supercase"
+            ]
           }
         ]
       },
